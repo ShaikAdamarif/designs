@@ -1,0 +1,19 @@
+CREATE TABLE IF NOT EXISTS admins (
+  id SERIAL PRIMARY KEY,
+  email TEXT UNIQUE NOT NULL,
+  password_hash TEXT NOT NULL,
+  created_at TIMESTAMPTZ DEFAULT NOW()
+);
+
+CREATE TABLE IF NOT EXISTS services (
+  id SERIAL PRIMARY KEY,
+  slug TEXT UNIQUE NOT NULL,
+  title TEXT NOT NULL,
+  features JSONB NOT NULL DEFAULT '[]',
+  price TEXT NOT NULL,
+  image TEXT NOT NULL,
+  phone TEXT NOT NULL DEFAULT '+919328017726',
+  email TEXT NOT NULL DEFAULT 'rvrathod4567@gmail.com',
+  sort_order INT NOT NULL DEFAULT 0,
+  updated_at TIMESTAMPTZ DEFAULT NOW()
+);

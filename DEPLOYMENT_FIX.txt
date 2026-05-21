@@ -1,0 +1,4 @@
+Fixed for Vercel + Neon deployment.
+React downgraded to 18.2.0 for Next.js 15 compatibility.
+Added .npmrc with legacy-peer-deps=true.
+Added Node version 20 support.
